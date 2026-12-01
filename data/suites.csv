@@ -1,2 +1,2 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","12877","Alets handling","MS-EDGE","2026-11-30","passed","2026-11-30","","alerts_prem.spec.ts","",""
+"","19627","Alets handling","MS-EDGE","2026-12-01","passed","2026-12-01","","alerts_prem.spec.ts","",""
