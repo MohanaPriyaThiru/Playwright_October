@@ -1,0 +1,9 @@
+[
+  { "UN": "secret_sauce", "pwd": "standard_user" },
+
+  { "UN": "standard_user", "pwd": "secret_sauce" },
+
+  { "UN": "#$%^&*(", "pwd": "standard_user" },
+
+  { "UN": "standard_user", "pwd": "              " }
+]

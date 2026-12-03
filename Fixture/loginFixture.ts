@@ -12,5 +12,6 @@ export const mytest = base.extend<loginFix>({
     await loginobj.login(d.username, d.PASSWORD);
     await loginobj.assertion();
     use(page);
+    console.log("LOGIn Fixture");
   },
 });

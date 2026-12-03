@@ -27,7 +27,7 @@ export default defineConfig({
   use: {
     viewport: null,
     launchOptions: { args: ["--start-maximized"] },
-    // headless: false,
+    headless: false,
     testIdAttribute: "data-test,data-testid",
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
